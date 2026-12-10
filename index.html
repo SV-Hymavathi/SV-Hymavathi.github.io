@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veera Hymavathi Sirisipalli | Computational Linguistics</title>
+<meta name="description" content="Veera Hymavathi Sirisipalli, PhD candidate in computational linguistics at IIT (BHU), Varanasi. Natural language generation from meaning representations, evaluation of MT and LLMs, Indian languages.">
+<style>
+  :root{
+    --ink:#1f2233; --muted:#5b6075; --bg:#fbfaf7; --card:#ffffff;
+    --brand:#283a7a; --brand-soft:#e8ecf8; --accent:#d9822b; --line:#e6e3dc;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.6;font-size:16.5px}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);
+      border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1040px;margin:auto}
+  nav .name{font-weight:700;color:var(--ink);letter-spacing:.2px}
+  nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:18px;margin:0;padding:0;font-size:15px}
+  nav ul a{color:var(--muted)} nav ul a:hover{color:var(--brand);text-decoration:none}
+  .wrap{max-width:1040px;margin:auto;padding:0 20px}
+  header.hero{padding:64px 0 40px}
+  .hero-grid{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center}
+  .avatar{width:220px;height:220px;border-radius:50%;object-fit:cover;border:6px solid var(--card);
+          box-shadow:0 8px 28px rgba(40,58,122,.18);background:var(--brand-soft)}
+  .avatar-fallback{display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:700;color:var(--brand)}
+  h1{font-size:40px;line-height:1.15;margin:0 0 8px}
+  .role{font-size:19px;color:var(--muted);margin:0 0 18px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+  .tags li{background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:4px 12px;font-size:14px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:9px 18px;border-radius:8px;border:1.5px solid var(--brand);font-weight:600;font-size:15px}
+  .btn.primary{background:var(--brand);color:#fff} .btn:hover{text-decoration:none;opacity:.9}
+  section{padding:36px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:26px;border-radius:3px;background:var(--accent)}
+  h3{font-size:18px;margin:22px 0 10px;color:var(--brand)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h4{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .stat{font-size:30px;font-weight:700;color:var(--brand);line-height:1}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+  .stats .card{text-align:center}
+  .stats .card p{margin-top:6px}
+  ol.pubs,ul.list{padding-left:20px;margin:0}
+  ol.pubs li,ul.list li{margin-bottom:10px}
+  .venue{font-style:italic}
+  .badge{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 7px;margin-left:4px;vertical-align:1px}
+  .b-pub{background:#e3f3e6;color:#21703a} .b-acc{background:#fff1df;color:#9a5a12} .b-rev{background:#eef0f4;color:#4d5468}
+  .me{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin-top:14px}
+  summary{cursor:pointer;font-weight:600;color:var(--brand)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .timeline{list-style:none;padding:0;margin:0}
+  .timeline li{display:grid;grid-template-columns:130px 1fr;gap:14px;margin-bottom:12px}
+  .timeline .when{color:var(--muted);font-size:14.5px;padding-top:1px}
+  .highlight{background:linear-gradient(90deg,#fff4e6,#fff);border-left:4px solid var(--accent);padding:12px 16px;border-radius:8px;margin-bottom:12px}
+  footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  @media (max-width:820px){
+    .hero-grid{grid-template-columns:1fr;text-align:center}
+    .avatar{margin:auto;width:170px;height:170px}
+    .tags,.btns{justify-content:center}
+    .grid3,.two{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    nav ul{display:none}
+    h1{font-size:32px}
+    .timeline li{grid-template-columns:1fr;gap:0}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="name" href="#top">V. H. Sirisipalli</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#data">Data &amp; Code</a></li>
+    <li><a href="#talks">Talks &amp; Awards</a></li>
+    <li><a href="#teaching">Teaching</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <img class="avatar" src="photo.jpg" alt="Photo of Veera Hymavathi Sirisipalli"
+         onerror="this.outerHTML='&lt;div class=&quot;avatar avatar-fallback&quot;&gt;VH&lt;/div&gt;'">
+  </div>
+  <div>
+    <h1>Veera Hymavathi Sirisipalli</h1>
+    <p class="role">PhD Candidate in Computational Linguistics<br>Department of Humanistic Studies, Indian Institute of Technology (BHU), Varanasi</p>
+    <ul class="tags">
+      <li>Natural Language Generation</li><li>Meaning Representations</li><li>P&#257;&#7751;inian Grammar</li>
+      <li>MT &amp; LLM Evaluation</li><li>Hindi &middot; Telugu &middot; English</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="cv.pdf">Download CV</a>
+      <a class="btn" href="mailto:sirisipallivhymavathi.rs.hss24@itbhu.ac.in">Email</a>
+      <a class="btn" href="https://orcid.org/0009-0008-2493-2538">ORCID</a>
+      <a class="btn" href="https://github.com/SV-Hymavathi">GitHub</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=7DN3I-MAAAAJ&amp;hl=en">Google Scholar</a>
+      <a class="btn" href="https://www.linkedin.com/in/sirisipalli-veera-hymavathi-6344a5223/">LinkedIn</a>
+    </div>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p>I am a computational linguist working on how machines can express meaning faithfully in natural language. My doctoral research, supervised by Dr. Sukhada at IIT (BHU), builds English generation from <strong>Universal Semantic Representation (USR)</strong>, a P&#257;&#7751;inian, k&#257;raka-based meaning representation of Hindi. I combine linguistic rules, which fix the content, with language models, which add fluency, and I study how machine translation systems and large language models change meaning when they translate Indian languages.</p>
+  <p>Since 2022 I have worked on the National Language Translation Mission (BHASHINI) project of the Ministry of Electronics and Information Technology, Government of India. I am qualified in UGC-NET (Linguistics, 2025) and GATE (Linguistics, 2024, All India Rank 35).</p>
+  <div class="stats">
+    <div class="card"><div class="stat">2,071</div><p>Hindi USRs in an open corpus</p></div>
+    <div class="card"><div class="stat">4</div><p>papers published or accepted</p></div>
+    <div class="card"><div class="stat">2</div><p>invited resource-person talks</p></div>
+    <div class="card"><div class="stat">6</div><p>courses as teaching assistant</p></div>
+  </div>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <h2>Research</h2>
+  <div class="grid3">
+    <div class="card"><h4>Generation from meaning</h4><p>Two routes from USR to English: a transfer grammar to Minimal Recursion Semantics, and <em>usr2chunk</em>, which turns USR into English chunks that a language model only orders and smooths.</p></div>
+    <div class="card"><h4>Faithfulness and evaluation</h4><p>Where MT systems and LLMs omit, add or change meaning; human evaluation with ethics approval; what automatic metrics and LLM judges miss.</p></div>
+    <div class="card"><h4>Language across languages</h4><p>The same meaning from Hindi and Telugu USRs; honorifics, negation, names, compound verbs and discourse in translation between Indian languages and English.</p></div>
+  </div>
+</div></section>
+
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  
+  <ol class="pubs">
+    <li><span class="me">Sirisipalli, V. H.</span>, Sukhada and Paul, S. (2026). A transfer grammar for mapping USR to MRS: Toward multilingual generation. <span class="venue">Multidisciplinary Science Journal</span>, 9(3), e2027102. <a href="https://doi.org/10.31893/multiscience.2027102">DOI</a> <span class="badge b-pub">Scopus</span></li>
+    <li><span class="me">Sirisipalli, V. H.</span>, Jha, S., Sukhada and Paul, S. (2026). Concept dictionary as a faithfulness backbone: A word-level error analysis of LLMs and MT systems in Hindi-to-English NLG. <span class="venue">SPELLL 2026, Springer CCIS</span>. <span class="badge b-acc">to appear</span></li>
+    <li><span class="me">Sirisipalli, V. H.</span>, Sukhada, Jha, S. and Paul, S. (2026). Beyond words: Discourse and speaker's-view errors in Hindi-to-English MT and LLMs. <span class="venue">BHASHA Workshop at ICON 2026</span>. <span class="badge b-acc">to appear</span></li>
+    <li>Sukhada, <span class="me">Sirisipalli, V. H.</span> and Paul, S. (2023). Generation of MRS abstract predicates from P&#257;&#7751;inian USR. <span class="venue">Proceedings of the 30th International Conference on Head-Driven Phrase Structure Grammar</span>, 122&ndash;142. <a href="https://doi.org/10.21248/hpsg.2023.7">DOI</a></li>
+  </ol>
+</div></section>
+
+<section id="data"><div class="wrap">
+  <h2>Data &amp; Code</h2>
+  <div class="two">
+    <div class="card"><h4>USR Hindi&ndash;English corpus and usr2chunk</h4><p>2,071 Universal Semantic Representations of tourism, health and geography texts, with English references, expert chunks and the usr2chunk generator.<br><a href="https://doi.org/10.5281/zenodo.23559461">Zenodo DOI</a> &middot; <a href="https://github.com/SV-Hymavathi/usr-hindi-english-corpus">GitHub</a></p></div>
+    <div class="card"><h4>USR-KG</h4><p>A knowledge graph of Hindi sentences built from P&#257;&#7751;inian meaning representations, in RDF.<br><a href="https://doi.org/10.5281/zenodo.24685840">Zenodo DOI</a></p></div>
+  </div>
+</div></section>
+
+<section id="talks"><div class="wrap">
+  <h2>Talks &amp; Awards</h2>
+  <div class="highlight"><strong>Best Paper Award</strong>, 14th National Conference of the Telugu Linguists' Forum, Hyderabad, March 2026.</div>
+  <ul class="timeline">
+    <li><span class="when">Dec 2026</span><span>BHASHA Workshop at ICON 2026, Gauhati University, Guwahati (paper)</span></li>
+    <li><span class="when">Dec 2026</span><span>SPELLL 2026 (oral presentation)</span></li>
+    <li><span class="when">Oct 2026</span><span><strong>Resource Person (Telugu)</strong>, National Workshop on <em>Bh&#257;rat&#299;ya Bh&#257;vaikya through Idiomatic Expressions</em>, Banaras Hindu University</span></li>
+    <li><span class="when">Jul 2026</span><span>Indian English and large language models, Rajagiri Knowledge Summit 2026, Kochi</span></li>
+    <li><span class="when">Mar 2026</span><span><strong>Invited talk (Resource Person)</strong>, 14th National Conference of the Telugu Linguists' Forum, VCIWU Hyderabad</span></li>
+    <li><span class="when">Sep 2025</span><span>Poster, Research and Innovation Day, IIT (BHU)</span></li>
+    <li><span class="when">2023</span><span>HPSG 2023, 30th International Conference on Head-Driven Phrase Structure Grammar</span></li>
+    <li><span class="when">Jun 2022</span><span>49th All India Conference of Dravidian Linguists, Banaras Hindu University</span></li>
+  </ul>
+</div></section>
+
+<section id="teaching"><div class="wrap">
+  <h2>Teaching</h2>
+  <div class="two">
+    <div>
+      <h3 style="margin-top:0">Teaching assistant, IIT (BHU)</h3>
+      <ul class="list">
+        <li>H-7207 Linguistic Data: Collection and Modelling (PhD course)</li>
+        <li>LLN-304 Introduction to Machine Translation</li>
+        <li>HS-481 Language and Media</li>
+        <li>HS-443 Vedic Perspectives towards Holistic Well-being</li>
+        <li>HPH-306 Introduction to N&#299;ti&#347;&#257;stras</li>
+        <li>HLM-153 / H-106 Education and Self</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Courses I can teach</h3>
+      <ul class="list">
+        <li>Introduction to Computational Linguistics</li>
+        <li>Semantics: Meaning in Language and Computation</li>
+        <li>Machine Translation and Language Generation for Indian Languages</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Department of Humanistic Studies, Indian Institute of Technology (BHU), Varanasi 221005, India<br>
+  <a href="mailto:sirisipallivhymavathi.rs.hss24@itbhu.ac.in">sirisipallivhymavathi.rs.hss24@itbhu.ac.in</a> &middot;
+  <a href="https://orcid.org/0009-0008-2493-2538">ORCID 0009-0008-2493-2538</a> &middot;
+  <a href="https://github.com/SV-Hymavathi">github.com/SV-Hymavathi</a></p>
+</div></section>
+
+<footer><div class="wrap">&copy; 2026 Veera Hymavathi Sirisipalli &middot; Last updated December 2026</div></footer>
+</body>
+</html>
